@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monster Code</title>
+<meta name="description" content="A game that drills programming basics — binary, logic, Python, algorithms — until they are automatic. Every skill starts at rank F.">
+<meta property="og:title" content="Monster Code">
+<meta property="og:description" content="Every skill starts at rank F. 10 stages, 49 skills, 43 ranks, then endless stars.">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#101016">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css?v=aeb5dc5f">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <button class="logo" id="logo" type="button" aria-label="Home">MONSTER&nbsp;CODE</button>
+  <div class="top-right">
+    <span class="overall" id="overall" hidden></span>
+    <div class="lang" id="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="de">DE</button>
+      <button type="button" data-lang="ru">RU</button>
+    </div>
+    <button class="icon-btn" id="settings-btn" type="button" aria-label="Settings" title="Settings">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8.6 4.9-.1-1.4 2-1.6-2-3.4-2.4.9a8 8 0 0 0-1.2-.7L16.5 4.6h-4l-.4 2.6c-.4.2-.8.4-1.2.7L8.5 7l-2 3.4 2 1.6v1.4l-2 1.6 2 3.4 2.4-.9c.4.3.8.5 1.2.7l.4 2.6h4l.4-2.6c.4-.2.8-.4 1.2-.7l2.4.9 2-3.4-2-1.6Z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="loading" id="loading">
+    <div class="big-logo">MONSTER CODE</div>
+    <p class="muted" id="loading-text">Loading Python…</p>
+    <div class="loadbar"><span id="loadbar"></span></div>
+  </section>
+</main>
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="icon-btn modal-close" id="modal-close" type="button" aria-label="Close">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.2/full/pyodide.js"></script>
+<script src="pysrc.js?v=09f654ed"></script>
+<script src="app.js?v=1701bd1e"></script>
+</body>
+</html>
